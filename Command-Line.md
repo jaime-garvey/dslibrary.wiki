@@ -3,5 +3,5 @@
 
 open command - opens file in default program
 
-''' ">" (overwrite file)
+''' ">" (overwrite file)'''
 ">>" (Append file by put this on bottom of file)
